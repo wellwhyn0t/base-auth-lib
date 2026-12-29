@@ -10,7 +10,23 @@ classifiers = [
     "Typing :: Typed",
 ]
 
-dependencies = []
+dependencies = [
+    "pydantic>=2.0",
+]
+[project.optional-dependencies]
+jwt = [
+    "PyJWT>=2.15.1",
+]
+
+passwords = [
+    "argon2-cffi>=25.1.0",
+]
+
+standard = [
+    "PyJWT>=2.15.1",
+    "argon2-cffi>=25.1.0",
+
+]
 
 [dependency-groups]
 dev = [
